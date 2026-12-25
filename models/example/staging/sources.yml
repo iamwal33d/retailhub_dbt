@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw
+    database: RETAILHUB_DB
+    schema: RAW
+    tables:
+      - name: CATEGORIES
+      - name: CUSTOMERS
+      - name: INVENTORY
+      - name: ORDER_ITEMS
+      - name: ORDERS
+      - name: PAYMENTS
+      - name: PRODUCTS
