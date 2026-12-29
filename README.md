@@ -1,15 +1,18 @@
-Welcome to your new dbt project!
+# RetailHub Analytics Pipeline
 
-### Using the starter project
+An end-to-end data analytics project built with Snowflake, dbt Cloud, and Tableau Public.
 
-Try running the following commands:
-- dbt run
-- dbt test
+## Live Dashboard
+View the interactive dashboard on Tableau Public: [RetailHub Dashboard](https://public.tableau.com/views/RetailHubDashboard/RetailHubSalesDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+## Tech Stack
+* **Data Warehouse:** Snowflake (`RETAILHUB_DB.RAW`)
+* **Transformation & Testing:** dbt Cloud
+* **Visualization:** Tableau Public
 
-
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [dbt community](https://getdbt.com/community) to learn from other analytics engineers
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+## Project Highlights
+* Loaded cleaned RetailHub CSV datasets (`Order_Items`, `Orders`, `Products`, `Categories`, `Inventory`) into Snowflake.
+* Built staging models and the `fct_order_revenue` mart model in dbt Cloud with passing automated schema tests.
+* Published a 1-page interactive Tableau Public dashboard tracking:
+  * **KPI Cards:** Total Revenue ($1,330.46), Total Orders (6), and Low-Stock Products (4)
+  * **Chart:** Revenue by Product (sorted descending)
+  * **Filter:** Interactive `Product Id` filter applied across all visuals
